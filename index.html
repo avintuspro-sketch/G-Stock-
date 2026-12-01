@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#1a0d09">
+<meta name="description" content="G-Stock : gérez vos stocks, vos ventes et vos alertes de réapprovisionnement, sur téléphone et ordinateur.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="G-Stock">
+
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>G-Stock — gestion de stock</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;700;800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="intro" role="group" aria-label="Animation du logo G-Stock"><div id="fl"></div><canvas id="ic" aria-hidden="true"></canvas></div>
+<main class="app" id="app"></main>
+<nav class="nav glass" aria-label="Navigation"><div class="brand"><img src="data:image/webp;base64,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" alt="" width="44" height="44"><b>G-Stock</b></div>
+<button data-a="nav" data-v="home" aria-label="Accueil"></button><button data-a="nav" data-v="stock" aria-label="Stock"></button>
+<button class="sc" data-a="sell" aria-label="Enregistrer une vente"></button>
+<button data-a="nav" data-v="sales" aria-label="Ventes"></button><button data-a="nav" data-v="conf" aria-label="Réglages"></button></nav>
+<div id="sheet" class="bd" data-a="close" hidden></div><div id="toast" role="status" aria-live="polite"></div>
+<input type="file" id="imp" accept="application/json,.json" hidden>
+<script src="app.js"></script><script src="intro.js"></script></body></html>
