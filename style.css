@@ -65,16 +65,17 @@ video{width:100%;aspect-ratio:1;object-fit:cover;border-radius:22px;background:#
 .imgtile{position:relative;width:112px;height:112px;border-radius:20px;border:2px dashed var(--line);background:var(--gl);display:grid;place-items:center;overflow:hidden;color:var(--mute);padding:0}.imgtile:hover{background:var(--gb)}.imgtile img{width:100%;height:100%;object-fit:cover}.imgtile .ti{display:grid;place-items:center;gap:4px;font-size:12px;font-weight:700}.imgtile .tb2{position:absolute;right:6px;bottom:6px;width:28px;height:28px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center}
 .pm{position:fixed;inset:0;z-index:60;background:rgba(30,12,8,.55);display:flex;align-items:flex-end;justify-content:center}.pmc{width:min(520px,100%);background:var(--sheet);border-radius:26px 26px 0 0;padding:18px 18px calc(18px + env(safe-area-inset-bottom,0px));display:grid;gap:10px}@media(min-width:700px){.pm{align-items:center}.pmc{border-radius:26px}}
 .zimg{display:block;width:100%;max-height:72vh;object-fit:contain;border-radius:18px;background:#000;margin:14px 0 8px}.zm{cursor:zoom-in}
+.seg{display:flex;gap:8px}.sgm{position:relative;flex:1;margin:0;font-size:inherit;color:inherit}.sgm input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}.sgm span{display:grid;place-items:center;min-height:46px;border-radius:14px;border:1px solid var(--gb);background:var(--gl);font-weight:700}.sgm input:checked+span{background:var(--ink);color:var(--bg)}.sgm input:focus-visible+span{outline:3px solid var(--acc);outline-offset:2px}
 .brand{display:none}.nav .lb{display:none}.narrow{max-width:720px}
 @media (hover:hover){.row:hover{transform:translateY(-2px);box-shadow:0 22px 40px -18px rgba(120,48,30,.55)}.cat:hover,.chip:hover{filter:brightness(1.06)}.btn:hover,.pill:hover{filter:brightness(1.07)}.nav button:hover{background:var(--gb)}.nav button.on:hover{background:var(--ink)}.nav .sc:hover{filter:brightness(1.08)}.x:hover{background:var(--gb)}}
 @media (min-width:1024px){
-body{padding-left:260px}
-.app{max-width:1120px;padding:34px 44px 56px}
-.nav{left:0;top:0;bottom:0;transform:none;width:260px;border-radius:0 30px 30px 0;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:6px;padding:26px 16px;overflow-y:auto}
-.brand{display:flex;align-items:center;gap:12px;padding:4px 10px 22px}.brand img{width:44px;height:44px;border-radius:12px}.brand b{font:800 22px "Bricolage Grotesque",Georgia,serif;letter-spacing:-.02em}
-.nav button{display:flex;align-items:center;justify-content:flex-start;gap:12px;width:auto;height:48px;padding:0 16px;border-radius:14px;font-weight:700}
-.nav .lb{display:inline}.nav .sc{width:auto;height:52px;margin:8px 0}
-.two-col{display:grid;grid-template-columns:1.35fr 1fr;gap:28px;align-items:start}.two-col>div{min-width:0}
-#list,.rowgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:12px}
-#list .row,.rowgrid .row{margin:0}#list>.empty,.rowgrid>.empty{grid-column:1/-1}
+:root[data-dev="pc"] body{padding-left:260px}
+:root[data-dev="pc"] .app{max-width:1120px;padding:34px 44px 56px}
+:root[data-dev="pc"] .nav{left:0;top:0;bottom:0;transform:none;width:260px;border-radius:0 30px 30px 0;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:6px;padding:26px 16px;overflow-y:auto}
+:root[data-dev="pc"] .brand{display:flex;align-items:center;gap:12px;padding:4px 10px 22px}:root[data-dev="pc"] .brand img{width:44px;height:44px;border-radius:12px}:root[data-dev="pc"] .brand b{font:800 22px "Bricolage Grotesque",Georgia,serif;letter-spacing:-.02em}
+:root[data-dev="pc"] .nav button{display:flex;align-items:center;justify-content:flex-start;gap:12px;width:auto;height:48px;padding:0 16px;border-radius:14px;font-weight:700}
+:root[data-dev="pc"] .nav .lb{display:inline}:root[data-dev="pc"] .nav .sc{width:auto;height:52px;margin:8px 0}
+:root[data-dev="pc"] .two-col{display:grid;grid-template-columns:1.35fr 1fr;gap:28px;align-items:start}:root[data-dev="pc"] .two-col>div{min-width:0}
+:root[data-dev="pc"] #list,:root[data-dev="pc"] .rowgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:12px}
+:root[data-dev="pc"] #list .row,:root[data-dev="pc"] .rowgrid .row{margin:0}:root[data-dev="pc"] #list>.empty,:root[data-dev="pc"] .rowgrid>.empty{grid-column:1/-1}
 }
